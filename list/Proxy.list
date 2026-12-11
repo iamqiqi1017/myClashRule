@@ -5,6 +5,7 @@ DOMAIN-SUFFIX,commandcode.ai
 DOMAIN-SUFFIX,sheapi.cc
 DOMAIN-SUFFIX,iamqiqi.in
 DOMAIN-SUFFIX,zzzcoding.org
+DOMAIN-SUFFIX,aihub.top
 
 # Cloudflare tunnel
 IP-CIDR,198.41.192.0/24,no-resolve

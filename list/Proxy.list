@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,zzzcoding.org
 DOMAIN-SUFFIX,aihub.top
 DOMAIN-SUFFIX,zzz.sd
 DOMAIN-SUFFIX,dgbmc.top
+DOMAIN-SUFFIX,usemagpie.ai
 
 # Cloudflare tunnel
 IP-CIDR,198.41.192.0/24,no-resolve
